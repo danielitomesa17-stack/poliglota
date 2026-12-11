@@ -2,7 +2,7 @@
 **Proyecto:** Persistencia políglota con agentes de IA · Bases de Datos II · 2026-2
 **Docente:** Manolo Pájaro Borrás
 **Integrantes:** _(Daniel Mesa Restrepo)_
-**Repositorio:** _(https://github.com/danielitomesa17-stack/poliglota)_  ·  **Video:** _(enlace)_
+**Repositorio:** _(https://github.com/danielitomesa17-stack/poliglota)_  ·  **Video:** _(https://youtu.be/sCqYzcILP0s)_
 
 ---
 
