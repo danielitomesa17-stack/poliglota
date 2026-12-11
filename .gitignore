@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credenciales
+.env
+
+# Salidas y temporales generados en las pruebas
+salidas/*
+!salidas/.gitkeep
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/

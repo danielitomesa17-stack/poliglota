@@ -1,0 +1,18 @@
+# Interfaz gráfica
+PyQt6>=6.6
+# IA (Google Gemini)
+google-genai>=1.0
+# Validación estática SQL
+sqlglot>=25.0
+# Drivers de bases de datos
+PyMySQL>=1.1
+cryptography>=42.0          # requerido por PyMySQL para caching_sha2_password (MySQL 8)
+psycopg[binary]>=3.1
+pymongo>=4.6
+cassandra-driver>=3.29
+neo4j>=5.20
+# Utilidades
+Faker>=24.0
+python-dotenv>=1.0
+# Pruebas
+pytest>=8.0
